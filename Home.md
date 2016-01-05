@@ -4,12 +4,22 @@ Welcome to the wiki! Individual pages are found in the sidebar on the right. Fee
 If you need help with the syntax used in editing this wiki, [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) is a good source.
 
 ## Table of Contents
-[[Installation|Installation]]
+[Getting Started](#Getting Started)
 
-[[Using Github|Using GitHub]]
+[Using GitHub](#Using GitHub)
+***
 
-[[Good Coding Practices|Good Coding Practices]]
+# Getting Started
+* [Download Eclipse Mars](https://www.eclipse.org/downloads/download.php?file=/oomph/epp/mars/R1a/eclipse-inst-win64.exe)
 
+* [Download FRC Update Suite](https://www.eclipse.org/downloads/download.php?file=/oomph/epp/mars/R1a/eclipse-inst-win64.exe)
 
+### WPILib
+WPILib is an FRC-supplied library that provides us with a variety of classes and structures with which we can interface with the robot. Without this library, our robot-specific code will not compile.
+
+WPILib can be installed through Eclipse. Simply select *`Help > Install New Software`* then enter http://first.wpi.edu/FRC/roborio/release/eclipse/ within the box.
+***
+
+#Using GitHub
 
 
