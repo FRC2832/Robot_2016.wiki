@@ -1,4 +1,3 @@
-# Installation
 The following things must be installed in order to program effectively:
 * Eclipse Mars (Java IDE)
 * WPILib (The FRC Library used to interface with the robot)
