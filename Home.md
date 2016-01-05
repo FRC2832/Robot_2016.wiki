@@ -10,6 +10,8 @@ If you need help with the syntax used in editing this wiki, [here](https://githu
 ***
 
 # Getting Started
+* [Here](http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java) is the official documentation to take you through installing Eclipse and adding WPILib
+
 * [Download Eclipse Mars](https://www.eclipse.org/downloads/download.php?file=/oomph/epp/mars/R1a/eclipse-inst-win64.exe)
 
 * [Download FRC Update Suite](https://www.eclipse.org/downloads/download.php?file=/oomph/epp/mars/R1a/eclipse-inst-win64.exe)
