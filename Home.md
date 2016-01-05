@@ -5,7 +5,10 @@ If you need help with the syntax used in editing this wiki, [here](https://githu
 
 ## Table of Contents
 [[Installation|Installation]]
+
 [[Using Github|Using GitHub]]
+
 [[Good Coding Practices|Good Coding Practices]]
+
 
 
