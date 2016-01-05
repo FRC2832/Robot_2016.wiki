@@ -10,7 +10,7 @@ If you need help with the syntax used in editing this wiki, [here](https://githu
 
 [[Good Coding Practices|Good Coding Practices]]
 
-[[test|#test]]
+[test](#test)
 
 # test
 
