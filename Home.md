@@ -3,6 +3,9 @@ Welcome to the wiki! Individual pages are found in the sidebar on the right. Fee
 
 If you need help with the syntax used in editing this wiki, [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) is a good source.
 
+## Table of Contents
+[[Installation|Installation]]
+[[Using Github|Using GitHub]]
+[[Good Coding Practices|Good Coding Practices]]
 
-[[test|Installation]]
 
