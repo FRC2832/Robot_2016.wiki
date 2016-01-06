@@ -3,7 +3,7 @@ Welcome to the wiki! Individual pages are found in the sidebar on the right. Fee
 
 If you need help with the syntax used in editing this wiki, [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) is a good source.
 
-## Table of Contents
+### Table of Contents
 [Getting Started](#gs)
 
 [Using GitHub](#ug)
@@ -31,6 +31,33 @@ WPILib can be installed through Eclipse. Simply select *`Help > Install New Soft
 ***
 <a name="pp">
 # Programming Practices
+###Comments
+*Please* use comments whenever possible. Comments allow others/your future self to understand your work. Comments in java work as follows:
 
+```java
+//this is a single-line comment; it affects only one line
+<CODE HERE>
+/*This is a paragraph comment;
+it doesn't end until
+you use these ending characters: */
+<CODE HERE>
+```
 
+Comments can also be used to "comment-out" lines of code (e.g., `\\System.out.println())`) if you want to keep some code around but don't want it running.
+
+###Documentation
+The most important form of commenting is documentation. PLEASE DOCUMENT whenever possible, as it makes coding within other classes of the project much easier. Documentation is placed above each function and has the following format:
+
+```java
+/**
+ * Describe your function here. Tell us what it does.
+ *
+ * @param param_name explain what each function parameter is used for
+ * @return           explain what the function returns
+*/
+public int doSomething(param_name)
+{
+...
+}
+```
 
