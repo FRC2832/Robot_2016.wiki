@@ -79,3 +79,5 @@ float num_in_float = (float)(num);
 #Programming Cheatsheet
 The following are WPILib-specific classes/functions that come up fairly frequently:
 <please add.
+
+[Full WPILib Javadoc](http://first.wpi.edu/FRC/roborio/release/docs/java/index.html)
