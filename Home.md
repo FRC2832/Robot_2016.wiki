@@ -7,6 +7,10 @@ If you need help with the syntax used in editing this wiki, [here](https://githu
 [Getting Started](#gs)
 
 [Using GitHub](#ug)
+
+[Programming Practices](#pp)
+
+[Code Documentation|Code Documentation]
 ***
 
 <a name="gs">
@@ -23,6 +27,10 @@ WPILib is an FRC-supplied library that provides us with a variety of classes and
 WPILib can be installed through Eclipse. Simply select *`Help > Install New Software`* then enter http://first.wpi.edu/FRC/roborio/release/eclipse/ within the box.
 ***
 <a name="ug">
-#Using GitHub
+# Using GitHub
+***
+<a name="pp">
+# Programming Practices
+
 
 
