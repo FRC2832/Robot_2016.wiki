@@ -62,3 +62,14 @@ public int doSomething(int param_name, float foo)
 }
 ```
 
+###Data types
+Know and understand the different data types, especially for numbers. `int` can only give integer values. `double` and `float` both describe any real value; while `double` is more accurate, many WPILib function require the use of `float`s, so plan accordingly.
+
+In Java, all decimal numbers (e.g. `3.6`) are treated as doubles; to treat them as floats, add an "f"
+ to the end (e.g. `3.6f`)
+
+To convert between applicable data types, use casting:
+```java
+int num = 5;
+float num_in_float = (float)(num);
+```
