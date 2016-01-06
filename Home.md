@@ -10,7 +10,7 @@ If you need help with the syntax used in editing this wiki, [here](https://githu
 
 [Programming Practices](#pp)
 
-[Code Documentation|Code Documentation]
+[[Code Documentation|Code Documentation]]
 ***
 
 <a name="gs">
