@@ -53,9 +53,10 @@ The most important form of commenting is documentation. PLEASE DOCUMENT whenever
  * Describe your function here. Tell us what it does.
  *
  * @param param_name explain what each function parameter is used for
+ * @param foo        each parameter gets its own line
  * @return           explain what the function returns
 */
-public int doSomething(param_name)
+public int doSomething(int param_name, float foo)
 {
 ...
 }
