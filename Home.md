@@ -108,7 +108,11 @@ float num_in_float = (float)(num);
 ```
 <a name="pc">
 #Programming Cheatsheet
-The following are WPILib-specific classes/functions that come up fairly frequently:
-<please add.
-
 [Full WPILib Javadoc](http://first.wpi.edu/FRC/roborio/release/docs/java/index.html)
+
+###Base Classes
+[Robot.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2016/Robot.java): The "main" class for the robot. Contains initiation and periodic functions. If you want something to always happen at the start of teleop/autonomous/robot boot, it goes here.
+
+[RobotMap.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2016/RobotMap.java): The "map" of all of the robot's hardware components. When we are adding a new wheel, sensor, etc. to the robot we need to instantiate it in this class. Making these components public allows us to access them via `RobotMap.componentName`.
+
+[OI.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2016/OI.java): Contains code related to the SmartDashboard and Gamepad. Mostly use this to add new data to the SmartDashboard.
