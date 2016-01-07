@@ -116,3 +116,36 @@ float num_in_float = (float)(num);
 [RobotMap.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2016/RobotMap.java): The "map" of all of the robot's hardware components. When we are adding a new wheel, sensor, etc. to the robot we need to instantiate it in this class. Making these components public allows us to access them via `RobotMap.componentName`.
 
 [OI.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2016/OI.java): Contains code related to the SmartDashboard and Gamepad. Mostly use this to add new data to the SmartDashboard.
+
+###Commands
+Commands are WPILib's way of doing "actions". Commands can be run in a set sequence or at the same time in either autonomous or teleop functions, meaning that if we use Commands correctly autonomous will simply be a list of instructions. Commands follow the following pattern:
+```java
+package org.usfirst.frc2832.Robot_2016.commands;
+import edu.wpi.first.wpilibj.command.Command;
+import org.usfirst.frc2832.Robot_2016.Robot;
+/**
+*Explain the Command Here.
+*/
+public class CommandName extends Command {
+public CommandName() {
+// Use requires() here to declare subsystem dependencies
+// eg. requires(chassis);
+}
+// Called just before this Command runs the first time
+protected void initialize() {
+}
+// Called repeatedly when this Command is scheduled to run
+protected void execute() {
+}
+// Make this return true when this Command no longer needs to run execute()
+protected boolean isFinished() {
+return false;
+}
+// Called once after isFinished returns true
+protected void end() {
+}
+// Called when another command which requires one or more of the same
+// subsystems is scheduled to run
+protected void interrupted() {
+}
+}
