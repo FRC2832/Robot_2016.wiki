@@ -124,7 +124,7 @@ package org.usfirst.frc2832.Robot_2016.commands;
 import edu.wpi.first.wpilibj.command.Command;
 import org.usfirst.frc2832.Robot_2016.Robot;
 /**
-*Explain the Command Here.
+*Explain the Command here.
 */
 public class CommandName extends Command {
 public CommandName() {
