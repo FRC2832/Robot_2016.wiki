@@ -50,9 +50,11 @@ First, go to *`Window > Perspective > Open Perspective > Other > Git`* and click
 
 Then, go to *`Window > Show View > Package Manager`* and click to open it. It will place it somewhere on your screen. I recommend dragging it next to he *`Git Repositories`* tab to combine them.
 
-To use this repository (Robot_2016) click on the middle folder icon in the very top of the *`Git Repositories`* tab which should be something like "Clone Git Repository". In the tob box, enter the URL of the repository (https://github.com/FRC2832/Robot_2016.git), which should also be available to copy directly to clipboard at the top of the *`Code`* tab of GitHub.
+To use this repository (Robot_2016) click on the middle folder icon in the very top of the *`Git Repositories`* tab which should be something like "Clone Git Repository". In the tob box, enter the URL of the repository (https://github.com/FRC2832/Robot_2016.git), which should also be available to copy directly to clipboard at the top of the *`Code`* tab of GitHub. 
 
 You can also log into your github account and store the account in eclipse at the bottom of this page if you choose, you don't have to now, but you will when you commit for the first time.
+
+Finally, to copy this into Package Manager, right click on the Project, (Robot_2016), and click on "Import Project", then make sure Robot_2016 is checked and "Import Existing Project", then it should be in the Package Explorer tab.
 
 Click next through all the other prompts and finish.
 ### Editing and Committing and Pushing
