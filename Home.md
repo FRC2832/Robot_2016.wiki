@@ -31,7 +31,7 @@ WPILib can be installed through Eclipse. Simply select *`Help > Install New Soft
 <a name="ug">
 # Using GitHub
 
-The Github website, which you are on, is fairly self-explanatory, but there are some things you should know:
+The GitHub website, which you are on, is fairly self-explanatory, but there are some things you should know:
 ## Issues
 The issues tab (To the right of the Code tab) contains issues. "Issues" is a catch-all term for bugs, enhancements, suggestions, to-dos, and discussion.
 
@@ -41,18 +41,18 @@ If you have an idea for something cool, or notice a bug, or anything else, feel 
 
 This tab should really be the first place you look for something to do if you're bored. In fact, you should look at the issues tab anyway every time you're about to work. Feel free to comment just suggestions or ideas too!
 
-Finally, if you see an issue and you wan't to help, but don't know how, please ask someone else and they should be glad to help you learn!
+Finally, if you see an issue and you want to help but don't know how, please ask someone else and they should be glad to help you learn!
 
-## Using Github in Eclipse
+## Using GitHub in Eclipse
 NOTE: This wiki does not endorse the GitHub client, although you can feel free to use it if it pleases you. All you need is Eclipse.
 ### Setting it up
 First, go to *`Window > Perspective > Open Perspective > Other > Git`* and click to open the Git perspective.
 
 Then, go to *`Window > Show View > Package Manager`* and click to open it. It will place it somewhere on your screen. I recommend dragging it next to he *`Git Repositories`* tab to combine them.
 
-To use this repository (Robot_2016) click on the middle folder icon in the very top of the *`Git Repositories`* tab which should be something like "Clone Git Repository". In the tob box, enter the URL of the repository (https://github.com/FRC2832/Robot_2016.git), which should also be available to copy directly to clipboard at the top of the *`Code`* tab of GitHub. 
+To use this repository (Robot_2016) click on the middle folder icon in the very top of the *`Git Repositories`* tab which should be something like "Clone Git Repository". In the top box, enter the URL of the repository (https://github.com/FRC2832/Robot_2016.git), which should also be available to copy directly to clipboard at the top of the *`Code`* tab of GitHub. 
 
-You can also log into your github account and store the account in eclipse at the bottom of this page if you choose, you don't have to now, but you will when you commit for the first time.
+You can also log into your GitHub account and store the account in Eclipse at the bottom of this page if you choose, you don't have to now, but you will when you commit for the first time.
 
 Finally, to copy this into Package Manager, right click on the Project, (Robot_2016), and click on "Import Project", then make sure Robot_2016 is checked and "Import Existing Project", then it should be in the Package Explorer tab.
 
@@ -60,7 +60,7 @@ Click next through all the other prompts and finish.
 ### Editing and Committing and Pushing
 Robot_2016 [master] should now appear in *`Git Repositories`*. What you will edit is the "Working Tree", which you can theoretically store anywhere on your computer. However, it is much easier to use the Package Explorer tab to edit, because it allows you to create new classes and such, although you certainly can not use Package Explorer if you wish.
 
-When you have finished your edits, you need to two things eventually, commit and push. Commit saves it to your local version of the repository. Pushing syncs it with Github. It is good practice before committing or pushing to do a "Fetch" or a "Pull", available from the Right Click menu in Git Repositories over the highest-level file. This updates any new changes before you try to save them, in case there are conflict. It should make you fetch before committing, but it is still good practice to do it yourself.
+When you have finished your edits, you need to two things eventually, commit and push. Commit saves it to your local version of the repository. Pushing syncs it with GitHub. It is good practice before committing or pushing to do a "Fetch" or a "Pull", available from the Right Click menu in Git Repositories over the highest-level file. This updates any new changes before you try to save them, in case there are conflict. It should make you fetch before committing, but it is still good practice to do it yourself.
 
 
 ***
