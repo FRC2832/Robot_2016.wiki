@@ -26,18 +26,18 @@ If you need help with the syntax used in editing this wiki, [here](https://githu
 ### WPILib
 WPILib is an FRC-supplied library that provides us with a variety of classes and structures with which we can interface with the robot. Without this library, our robot-specific code will not compile.
 
-WPILib can be installed through Eclipse. Simply select *`Help > Install New Software`* then enter http://first.wpi.edu/FRC/roborio/release/eclipse/ within the box.
+WPILib can be installed through Eclipse. Simply select *`Help > Install New Software > Add`*, then enter http://first.wpi.edu/FRC/roborio/release/eclipse/ within the location box. Enter a meaningful name like "FRC Plugins" in the name box.
 ***
 <a name="ug">
 # Using GitHub
 
-The GitHub website, which you are on, is fairly self-explanatory, but there are some things you should know:
+The GitHub website is fairly self-explanatory, but there are some things you should know:
 ## Issues
 The issues tab (To the right of the Code tab) contains issues. "Issues" is a catch-all term for bugs, enhancements, suggestions, to-dos, and discussion.
 
 If you see a open issue that interests you, go ahead and work on it! Make sure you read all the comments, and even comment on your own. If you finish the issue, close it (an option while commenting), if you make progress but do not finish, just comment what you have done so far. Communication is key!
 
-If you have an idea for something cool, or notice a bug, or anything else, feel free to create an issue. Just be descriptive in writing about it. Issues can also in theory be made if there is a problem with this wiki. (A page is confusing, or seems to be missing stuff, and you don't know how to fix it). Although it may be better in this case to simply talk to someone about getting it fixed.
+If you have an idea for something cool or notice a bug, feel free to create an issue. Just be descriptive in writing about it. Issues can also in theory be made if there is a problem with this wiki. (A page is confusing, or seems to be missing stuff, and you don't know how to fix it). Although it may be better in this case to simply talk to someone about getting it fixed.
 
 This tab should really be the first place you look for something to do if you're bored. In fact, you should look at the issues tab anyway every time you're about to work. Feel free to comment just suggestions or ideas too!
 
