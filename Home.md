@@ -12,6 +12,8 @@ If you need help with the syntax used in editing this wiki, [here](https://githu
 
 [Programming Cheatsheet](#pc)
 
+[Smart Dashboard](#sd)
+
 [[Code Documentation|Code Documentation]]
 ***
 
@@ -153,3 +155,15 @@ protected void end() {
 protected void interrupted() {
 }
 }
+```
+<a name="sd">
+#The Dashbaord
+The Dashboard is the interface anyone operating the robot will use alongside the Driver Station. The Driver Station provides very broad operation (On/Off) and debugging (is it connected? is a gamepad plugged in?). But most importantly, it is fixed. We can't change the driver station. However, the dashboard is where we can add everything we want: images, labels, indicators, camera feeds, radio buttons, etc.
+
+There are two types of java dashboards, the Smart Dashboard, and the SFX Dashboard. These are both accessed in code the same way, that is, our code shouldn't change depending on either one we do. To output to the Smartdashboard use a method like `SmartDashboard.putNumber("MyNumber", 5);`. There is also putString, putData, etc. The general parameters are `(name, value)`. For commands, use `SmartDashboard.putData("Shoot", new Shoot());`. 
+
+Both dashboards then take this incoming data and display it in some way. The Smart Dashboard is more basic, where the SFX Dashboard has fancy tools like CSS and is in general fancier. The Smart Dashboard is easier to work with and is simpler and default.
+
+The incoming data is just spread bare all over the screen though. Then, we must edit the Layout. The layout has nothing to do with the code, merely it defines places for things and we can add things like labels and images in this file. The layout file is totally separate from the code and is not necessary, though optimal.
+
+To make the SFX dashboard open up automatically with the Driver Station instead of the Smart Dashboard, follow the instructions [Here](http://wpilib.screenstepslive.com/s/4485/m/26401/l/255410-setting-sfx-to-launch-with-the-ds), and undo them to change back. It is essentially just changing the path defined in the FRC DS Data Storage.ini file in C:\Users\<Your Name>\Public\Public Documents\FRC to sfx.jar or SmartDashboard.jar.
