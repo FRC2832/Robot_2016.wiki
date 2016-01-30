@@ -50,11 +50,11 @@ Finally, if you see an issue and you want to help but don't know how, please ask
 ## Using GitHub in Eclipse
 NOTE: This wiki does not endorse the GitHub client, although you can feel free to use it if it pleases you. All you need is Eclipse.
 ### Setting it up
-First, go to *`Window > Perspective > Open Perspective > Other > Git`* and click to open the Git perspective.
+First, go to *`Window > Perspective > Open Perspective > Other > Git`* and click to open the Git perspective. A tab opens with options displayed on screen.
 
-Then, go to *`Window > Show View > Package Manager`* and click to open it. It will place it somewhere on your screen. I recommend dragging it next to he *`Git Repositories`* tab to combine them.
+Next, go to *`Window > Show View > Package Explorer`* and click to open it. It will place it somewhere on your screen. I recommend dragging it next to he *`Git Repositories`* tab to combine them.
 
-To use this repository (Robot_2016) click on the middle folder icon in the very top of the *`Git Repositories`* tab which should be something like "Clone Git Repository". In the top box, enter the URL of the repository (https://github.com/FRC2832/Robot_2016.git), which should also be available to copy directly to clipboard at the top of the *`Code`* tab of GitHub. 
+Finally, click back to the *'Git Repositories'* tab. To use this repository (Robot_2016) click on the middle folder icon in the very top of the *`Git Repositories`* tab which should be something like "Clone Git Repository". In the top box, enter the URL of the repository (https://github.com/FRC2832/Robot_2016.git), which should also be available to copy directly to clipboard at the top of the *`Code`* tab of GitHub. 
 
 You can also log into your GitHub account and store the account in Eclipse at the bottom of this page if you choose, you don't have to now, but you will when you commit for the first time.
 
