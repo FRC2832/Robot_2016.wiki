@@ -14,6 +14,8 @@ If you need help with the syntax used in editing this wiki, [here](https://githu
 
 [Smart Dashboard](#sd)
 
+[Arduino Plugin for Eclipse](#zz)
+
 [[Code Documentation|Code Documentation]]
 ***
 
@@ -167,3 +169,7 @@ Both dashboards then take this incoming data and display it in some way. The Sma
 The incoming data is just spread bare all over the screen though. Then, we must edit the Layout. The layout has nothing to do with the code, merely it defines places for things and we can add things like labels and images in this file. The layout file is totally separate from the code and is not necessary, though optimal.
 
 To make the SFX dashboard open up automatically with the Driver Station instead of the Smart Dashboard, follow the instructions [Here](http://wpilib.screenstepslive.com/s/4485/m/26401/l/255410-setting-sfx-to-launch-with-the-ds), and undo them to change back. It is essentially just changing the path defined in the FRC DS Data Storage.ini file in C:\Users\<Your Name>\Public\Public Documents\FRC to sfx.jar or SmartDashboard.jar.
+
+<a name="zz">
+###Arduino Plugin for Eclipse
+Goto help/install new software. Then, paste this link, "http://www.baeyens.it/eclipse/nightly" Procede to install everything and accept when requested. To add a board go into project preferences/arduino. It will likely be COM3 or COM4 depending on usb port. You can proceed to create a new project under new project/arduino sketch or import one form GitHub. When you want to push to the board you can click upload sketch and agree to build before uploading.
