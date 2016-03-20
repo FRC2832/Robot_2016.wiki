@@ -179,17 +179,17 @@ To make the SFX dashboard open up automatically with the Driver Station instead 
 For installing the arduino plugin: Go to help/install new software. Then, paste this link, http://www.baeyens.it/eclipse/nightly Procede to install everything and accept when requested. To add a board go into project preferences/arduino. It will likely be COM3 or COM4 depending on usb port. You can proceed to create a new project under new project/arduino sketch or import one form GitHub. When you want to push to the board you can click upload sketch and agree to build before uploading.
 
 <a name="vw">
-###Virtual Whiteboard
+#Virtual Whiteboard
    Things that were either written on whiteboard, or just things that we want to make a note to self, as to not leave things written on the whiteboard for weeks upon weeks.
 
-##Raspberry Pi
+###Raspberry Pi
 10.28.32.53
 user: pi
 pass: raspberry
 commands: /home/pi/vision/start.sh
           /home/pi/vision/stop.sh
 
-##Camera Login (I think this is Axis camera)
+###Camera Login (I think this is Axis camera)
 User: root
 Pass: FRC
 try username FRC if it doesn't work
