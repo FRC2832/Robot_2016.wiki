@@ -16,6 +16,8 @@ If you need help with the syntax used in editing this wiki, [here](https://githu
 
 [Arduino Plugin for Eclipse](#zz)
 
+[Virtual Whiteboard](#vw)
+
 [[Code Documentation|Code Documentation]]
 ***
 
@@ -175,3 +177,20 @@ To make the SFX dashboard open up automatically with the Driver Station instead 
    It will probably be easier to just go to https://www.arduino.cc/en/Main/Software and install the software. Once installed, go to sketch, include library, and manage libraries. Search for Adafruit Neopixel and install it. Next, return to sketch, include library, and add a zip library. Navigate to your git directory and open ROBOT_2016_LIGHTS, select CAN_BUS_SHIELD-master.zip. To push the code, go to tools, port, and select the port the arduino is plugged in on if it is not already selected. Click the upload button to push to arduino.
 
 For installing the arduino plugin: Go to help/install new software. Then, paste this link, http://www.baeyens.it/eclipse/nightly Procede to install everything and accept when requested. To add a board go into project preferences/arduino. It will likely be COM3 or COM4 depending on usb port. You can proceed to create a new project under new project/arduino sketch or import one form GitHub. When you want to push to the board you can click upload sketch and agree to build before uploading.
+
+<a name="vw">
+###Virtual Whiteboard
+   Things that were either written on whiteboard, or just things that we want to make a note to self, as to not leave things written on the whiteboard for weeks upon weeks.
+
+##Raspberry Pi
+10.28.32.53
+user: pi
+pass: raspberry
+commands: /home/pi/vision/start.sh
+          /home/pi/vision/stop.sh
+
+##Camera Login (I think this is Axis camera)
+User: root
+Pass: FRC
+try username FRC if it doesn't work
+or warriors 2832
