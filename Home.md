@@ -23,10 +23,7 @@ If you need help with the syntax used in editing this wiki, [here](https://githu
 
 <a name="gs">
 # Getting Started
-* For the best, most efficient, and most sensible method for installing Eclipse and WPILib, please click [here](https://goo.gl/Tes2Wb)
-* [Here](http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java) is the official documentation to take you through installing Eclipse and adding WPILib
-
-* [Download Eclipse Mars](https://www.eclipse.org/downloads/download.php?file=/oomph/epp/mars/R1a/eclipse-inst-win64.exe)
+* For the best, most efficient, most sensible, and most thorough method for installing Eclipse and WPILib, please click [here](https://goo.gl/Tes2Wb)
 
 * [Download FRC Update Suite](http://wpilib.screenstepslive.com/s/4485/m/13809/l/144150-installing-the-frc-2016-update-suite-all-languages)
 
