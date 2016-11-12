@@ -32,7 +32,7 @@ If you need help with the syntax used in editing this wiki, [here](https://githu
 ### WPILib
 WPILib is an FRC-supplied library that provides us with a variety of classes and structures with which we can interface with the robot. Without this library, our robot-specific code will not compile.
 
-If you completed Eclipse and WPI install above they you're all set, otherwise WPILib can be installed through Eclipse. Simply select *`Help > Install New Software > Add`*, then enter http://first.wpi.edu/FRC/roborio/release/eclipse/ within the location box. Enter a meaningful name like "FRC Plugins" in the name box.
+If you completed Eclipse and WPI install above then you're all set, otherwise WPILib can be installed through Eclipse. Simply select *`Help > Install New Software > Add`*, then enter http://first.wpi.edu/FRC/roborio/release/eclipse/ within the location box. Enter a meaningful name like "FRC Plugins" in the name box.
 ***
 <a name="ug">
 # Using GitHub
