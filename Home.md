@@ -23,7 +23,7 @@ If you need help with the syntax used in editing this wiki, [here](https://githu
 
 <a name="gs">
 # Getting Started
-* Note for 2017: Hold off on installing the WPILib and FRC Update software as a new version will be released with the game.
+*** Note for 2017: Hold off on installing the WPILib and FRC Update software as a new version will be released with the game.**
 
 * [Installing Eclipse and WPILib](https://goo.gl/Tes2Wb) - the best, most efficient, most sensible, and most thorough method
 
